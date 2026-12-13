@@ -1,0 +1,22 @@
+gitignore
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.slx.autosave
+*.slx.r20*
+*.mdl.autosave
+*.mdl.r20*
+*.mex*
+*.p
+*.slxc
+slprj/
+sfprj/
+codegen/
+
+# OS-generated clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Uncomment the line below ONLY if your .mat files are too large (>100 MB) for GitHub
+# *.mat
